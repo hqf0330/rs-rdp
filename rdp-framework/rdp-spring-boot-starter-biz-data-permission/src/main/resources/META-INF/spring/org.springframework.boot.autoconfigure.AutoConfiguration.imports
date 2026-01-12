@@ -1,0 +1,2 @@
+com.rs.rdp.framework.datapermission.config.RdpDataPermissionAutoConfiguration
+com.rs.rdp.framework.datapermission.config.RdpDeptDataPermissionAutoConfiguration

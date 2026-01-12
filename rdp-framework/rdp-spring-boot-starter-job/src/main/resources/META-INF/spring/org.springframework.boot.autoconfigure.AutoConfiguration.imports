@@ -1,0 +1,2 @@
+com.rs.rdp.framework.quartz.config.RdpQuartzAutoConfiguration
+com.rs.rdp.framework.quartz.config.RdpAsyncAutoConfiguration

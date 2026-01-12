@@ -1,0 +1,3 @@
+com.rs.rdp.framework.datasource.config.RdpDataSourceAutoConfiguration
+com.rs.rdp.framework.mybatis.config.RdpMybatisAutoConfiguration
+com.rs.rdp.framework.translate.config.RdpTranslateAutoConfiguration

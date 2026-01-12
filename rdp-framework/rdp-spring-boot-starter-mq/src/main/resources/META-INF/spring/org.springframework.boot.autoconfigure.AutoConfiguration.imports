@@ -1,0 +1,3 @@
+com.rs.rdp.framework.mq.redis.config.RdpRedisMQProducerAutoConfiguration
+com.rs.rdp.framework.mq.redis.config.RdpRedisMQConsumerAutoConfiguration
+com.rs.rdp.framework.mq.rabbitmq.config.RdpRabbitMQAutoConfiguration

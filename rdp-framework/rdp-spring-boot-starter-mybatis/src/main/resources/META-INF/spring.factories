@@ -1,0 +1,2 @@
+org.springframework.boot.env.EnvironmentPostProcessor=\
+  com.rs.rdp.framework.mybatis.config.IdTypeEnvironmentPostProcessor

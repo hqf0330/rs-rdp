@@ -1,0 +1,4 @@
+com.rs.rdp.framework.idempotent.config.RdpIdempotentConfiguration
+com.rs.rdp.framework.lock4j.config.RdpLock4jConfiguration
+com.rs.rdp.framework.ratelimiter.config.RdpRateLimiterConfiguration
+com.rs.rdp.framework.signature.config.RdpApiSignatureAutoConfiguration

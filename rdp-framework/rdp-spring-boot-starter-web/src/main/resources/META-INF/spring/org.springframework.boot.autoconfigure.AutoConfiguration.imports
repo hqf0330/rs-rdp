@@ -1,0 +1,7 @@
+com.rs.rdp.framework.apilog.config.RdpApiLogAutoConfiguration
+com.rs.rdp.framework.jackson.config.RdpJacksonAutoConfiguration
+com.rs.rdp.framework.swagger.config.RdpSwaggerAutoConfiguration
+com.rs.rdp.framework.web.config.RdpWebAutoConfiguration
+com.rs.rdp.framework.xss.config.RdpXssAutoConfiguration
+com.rs.rdp.framework.banner.config.RdpBannerAutoConfiguration
+com.rs.rdp.framework.encrypt.config.RdpApiEncryptAutoConfiguration

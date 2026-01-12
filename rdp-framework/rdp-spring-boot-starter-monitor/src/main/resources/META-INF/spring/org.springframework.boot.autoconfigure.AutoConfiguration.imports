@@ -1,0 +1,2 @@
+com.rs.rdp.framework.tracer.config.RdpTracerAutoConfiguration
+com.rs.rdp.framework.tracer.config.RdpMetricsAutoConfiguration

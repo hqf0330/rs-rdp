@@ -1,0 +1,2 @@
+com.rs.rdp.framework.redis.config.RdpRedisAutoConfiguration
+com.rs.rdp.framework.redis.config.RdpCacheAutoConfiguration

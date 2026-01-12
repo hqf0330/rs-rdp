@@ -1,0 +1,3 @@
+com.rs.rdp.framework.security.config.RdpSecurityAutoConfiguration
+com.rs.rdp.framework.security.config.RdpWebSecurityConfigurerAdapter
+com.rs.rdp.framework.operatelog.config.RdpOperateLogConfiguration
