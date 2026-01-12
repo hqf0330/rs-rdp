@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <groupId>com.rs.rdp</groupId>
+        <artifactId>rdp</artifactId>
+        <version>${revision}</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+    <artifactId>rdp-module-develop</artifactId>
+    <packaging>jar</packaging>
+
+    <name>${project.artifactId}</name>
+    <description>
+        develop 模块，数据开发相关功能。
+        包括：数据源管理、脚本管理、调度配置、执行管理等
+    </description>
+
+    <dependencies>
+        <!-- rdp-common 基础依赖 -->
+        <dependency>
+            <groupId>com.rs.rdp</groupId>
+            <artifactId>rdp-common</artifactId>
+        </dependency>
+
+        <!-- 业务组件 -->
+        <dependency>
+            <groupId>com.rs.rdp</groupId>
+            <artifactId>rdp-spring-boot-starter-biz-tenant</artifactId>
+        </dependency>
+
+        <!-- Web 相关 -->
+        <dependency>
+            <groupId>com.rs.rdp</groupId>
+            <artifactId>rdp-spring-boot-starter-security</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.rs.rdp</groupId>
+            <artifactId>rdp-spring-boot-starter-web</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-validation</artifactId>
+        </dependency>
+
+        <!-- DB 相关（后续脚本管理需要） -->
+        <dependency>
+            <groupId>com.rs.rdp</groupId>
+            <artifactId>rdp-spring-boot-starter-mybatis</artifactId>
+        </dependency>
+
+        <!-- Redis 缓存（可选，数据源列表缓存） -->
+        <dependency>
+            <groupId>com.rs.rdp</groupId>
+            <artifactId>rdp-spring-boot-starter-redis</artifactId>
+        </dependency>
+
+    </dependencies>
+
+</project>
