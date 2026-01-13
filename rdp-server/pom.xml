@@ -31,6 +31,12 @@
             <artifactId>rdp-module-infra</artifactId>
             <version>${revision}</version>
         </dependency>
+        <!-- 数据开发模块 -->
+        <dependency>
+            <groupId>com.rs.rdp</groupId>
+            <artifactId>rdp-module-develop</artifactId>
+            <version>${revision}</version>
+        </dependency>
 
         <!-- 会员中心。默认注释，保证编译速度 -->
 <!--        <dependency>-->

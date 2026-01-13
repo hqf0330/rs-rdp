@@ -96,10 +96,18 @@ public class DatasourceController {
     }
 
     @PostMapping("/test-connection")
-    @Operation(summary = "测试数据源连接")
+    @Operation(summary = "测试数据源连接（新建时）")
     @PreAuthorize("@ss.hasPermission('develop:datasource:query')")
     public CommonResult<Boolean> testConnection(@Valid @RequestBody DatasourceCreateReqVO reqVO) {
         return success(datasourceService.testConnection(reqVO));
+    }
+
+    @GetMapping("/test-connection")
+    @Operation(summary = "测试数据源连接（已保存的）")
+    @Parameter(name = "id", description = "数据源ID", required = true, example = "1")
+    @PreAuthorize("@ss.hasPermission('develop:datasource:query')")
+    public CommonResult<Boolean> testConnectionById(@RequestParam("id") Long id) {
+        return success(datasourceService.testConnectionById(id));
     }
 
 }

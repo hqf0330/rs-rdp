@@ -3,8 +3,6 @@ package com.rs.rdp.module.develop.controller.admin.datasource.vo;
 import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;
 
-import java.time.LocalDateTime;
-
 @Schema(description = "管理后台 - 数据源响应 VO")
 @Data
 public class DatasourceRespVO {
@@ -39,10 +37,10 @@ public class DatasourceRespVO {
     @Schema(description = "备注", example = "业务系统MySQL数据库")
     private String remark;
 
-    @Schema(description = "创建时间")
-    private LocalDateTime createTime;
+    @Schema(description = "创建时间（时间戳）")
+    private Long createTime;
 
-    @Schema(description = "更新时间")
-    private LocalDateTime updateTime;
+    @Schema(description = "更新时间（时间戳）")
+    private Long updateTime;
 
 }

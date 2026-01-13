@@ -69,11 +69,19 @@ public interface DatasourceService {
     void updateDatasourceStatus(Long id, Integer status);
 
     /**
-     * 测试数据源连接
+     * 测试数据源连接（新建时）
      *
      * @param reqVO 数据源配置
      * @return 是否连接成功
      */
     Boolean testConnection(DatasourceCreateReqVO reqVO);
+
+    /**
+     * 测试数据源连接（已保存的，根据ID）
+     *
+     * @param id 数据源ID
+     * @return 是否连接成功
+     */
+    Boolean testConnectionById(Long id);
 
 }

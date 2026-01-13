@@ -18,16 +18,13 @@ import java.time.Duration;
 public class JarvisAutoConfiguration {
 
     @Bean
-    public RestTemplate jarvisRestTemplate(JarvisProperties properties) {
-        return new RestTemplateBuilder()
+    public JarvisClient jarvisClient(JarvisProperties properties) {
+        // 直接创建 RestTemplate，不注册为 bean，避免和其他 RestTemplate 冲突
+        RestTemplate restTemplate = new RestTemplateBuilder()
                 .connectTimeout(Duration.ofMillis(properties.getConnectTimeout()))
                 .readTimeout(Duration.ofMillis(properties.getReadTimeout()))
                 .build();
-    }
-
-    @Bean
-    public JarvisClient jarvisClient(RestTemplate jarvisRestTemplate, JarvisProperties properties) {
-        return new JarvisClient(jarvisRestTemplate, properties);
+        return new JarvisClient(restTemplate, properties);
     }
 
 }

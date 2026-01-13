@@ -69,4 +69,10 @@ public class DatasourceServiceImpl implements DatasourceService {
         return jarvisClient.testConnection(reqVO);
     }
 
+    @Override
+    public Boolean testConnectionById(Long id) {
+        log.info("[testConnectionById][测试数据源连接: id={}]", id);
+        return jarvisClient.testConnectionById(id);
+    }
+
 }
